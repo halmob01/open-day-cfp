@@ -49,3 +49,8 @@ in fondo alla pagina (i «pezzi»). Un passo è un oggetto con:
 Dopo ogni modifica si lancia `node test/impara.test.mjs` (serve Playwright con Chromium):
 per ogni passo verifica che con il codice di partenza almeno un controllo fallisca, che con
 la soluzione passino tutti, e che non ci siano errori. Se il test fallisce, dice quale passo.
+
+
+## Riuso in altri progetti
+
+[Inventario dei componenti riutilizzabili](docs/COMPONENTI-RIUTILIZZABILI.md): funzioni, applicazioni, dipendenze e limiti.
